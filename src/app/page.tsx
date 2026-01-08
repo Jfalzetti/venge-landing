@@ -67,8 +67,7 @@ Any updates to this policy will be reflected with a new
 
 ## Contact
 
-For questions about this privacy policy, open an issue at:
-https://github.com/Jfalzetti/venge-thingy
+For questions about this privacy policy, contact pix? on Venge
 
 ---
 
